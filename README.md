@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| An editor | [Open the local console source](public/index.html) | Rehearse slot ownership and receipts with fictional records. |
+| An editor | [Open the local console source](public/index.html) | Set a recurring slot owner across dates, then open a dated draft to inspect its own owner. |
 | A developer | [Read the checks](tests/project.test.mjs) | Inspect what the local reference tests. |
 | A workflow contributor | [Explore the state library](https://github.com/jonathanbabec5-hash/potify-operations-workflow) | Compare the separate review and publication state model. |
 
